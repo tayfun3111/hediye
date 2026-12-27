@@ -632,6 +632,14 @@
         lightboxImg.src = "";
       }
     }
+    });
+
+    function closeLightbox(e) {
+      if (e.target === lightbox || e.target.classList.contains("lightbox-close")) {
+        lightbox.classList.remove("open");
+        lightboxImg.src = "";
+      }
+    }
 
     const noBtn = document.getElementById("noBtn");
     const stage = document.getElementById("btnStage");
