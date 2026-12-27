@@ -577,7 +577,7 @@
     </header>
 
     <!-- Özür Mektubu -->
-    <article class="letter-paper">
+    <article class="letter-paper" id="apology-letter">
       <p>
         Açelya, özür dilerim. Aptallık ettim ve pişmanım bunu biliyorum.
         Bana sabrettiğin, daha iyi biri olmayı öğrettiğin ve hâlâ yanımda olduğun için teşekkür ederim.
@@ -605,7 +605,8 @@
     <section class="section-card">
       <h2 class="section-title">Fotoğraflarımız</h2>
       <p class="section-sub">Bizden kalan en güzel kareler</p>
-      <div class="photo-item" onclick="openLightbox('foto1.jpg')">
+      <div class="photo-grid">
+        <div class="photo-item" onclick="openLightbox('foto1.jpg')">
           <div class="photo-fallback">foto1.jpg eklendiğinde burada görünecek</div>
           <img src="foto1.jpg" alt="Tayfun ve Açelya 1" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" />
         </div>
@@ -631,7 +632,7 @@
       <div class="map-wrap">
         <iframe
           title="Edirne Otogarı Harita"
-          loading="lazy"const lightbox = document.getElementById("lightbox");
+          loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
           src="https://www.google.com/maps?q=Edirne%20Otogar%C4%B1&output=embed">
         </iframe>
@@ -699,7 +700,32 @@
 
   </main>
 
+  <!-- Fotoğrafa tıklanınca açılan büyük görünüm -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Büyük fotoğraf görünümü" onclick="closeLightbox()">
+    <button class="lightbox-close" type="button" aria-label="Kapat" onclick="event.stopPropagation(); closeLightbox();">&times;</button>
+    <img id="lightboxImage" src="" alt="Büyütülmüş fotoğraf" onclick="event.stopPropagation()" />
+  </div>
+
   <script>
+    // Fotoğrafları büyütme ve kapatma
+    function openLightbox(imageSrc) {
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImage = document.getElementById("lightboxImage");
+      lightboxImage.src = imageSrc;
+      lightbox.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      const lightbox = document.getElementById("lightbox");
+      lightbox.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeLightbox();
+    });
+
     // Mektubu açma
     const openBtn = document.getElementById("openLetterBtn");
     const intro = document.getElementById("intro-screen");
