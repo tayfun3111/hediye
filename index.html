@@ -308,8 +308,9 @@
   border: 1px solid var(--border);
   background: rgba(255,255,255,0.03);
   position: relative;
-  cursor: pointer;
+  cursor: zoom-in;
   -webkit-tap-highlight-color: transparent;
+  user-select: none;
 }
 
 .photo-item img {
@@ -606,19 +607,19 @@
       <h2 class="section-title">Fotoğraflarımız</h2>
       <p class="section-sub">Bizden kalan en güzel kareler</p>
       <div class="photo-grid">
-        <div class="photo-item" onclick="openLightbox('foto1.jpg')">
+        <div class="photo-item" role="button" tabindex="0" aria-label="Fotoğrafı büyüt" data-photo="foto1.jpg">
           <div class="photo-fallback">foto1.jpg eklendiğinde burada görünecek</div>
           <img src="foto1.jpg" alt="Tayfun ve Açelya 1" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" />
         </div>
-        <div class="photo-item" onclick="openLightbox('foto2.jpg')">
+        <div class="photo-item" role="button" tabindex="0" aria-label="Fotoğrafı büyüt" data-photo="foto2.jpg">
           <div class="photo-fallback">foto2.jpg eklendiğinde burada görünecek</div>
           <img src="foto2.jpg" alt="Tayfun ve Açelya 2" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" />
         </div>
-        <div class="photo-item" onclick="openLightbox('foto3.jpg')">
+        <div class="photo-item" role="button" tabindex="0" aria-label="Fotoğrafı büyüt" data-photo="foto3.jpg">
           <div class="photo-fallback">foto3.jpg eklendiğinde burada görünecek</div>
           <img src="foto3.jpg" alt="Tayfun ve Açelya 3" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" />
         </div>
-        <div class="photo-item" onclick="openLightbox('foto4.jpg')">
+        <div class="photo-item" role="button" tabindex="0" aria-label="Fotoğrafı büyüt" data-photo="foto4.jpg">
           <div class="photo-fallback">foto4.jpg eklendiğinde burada görünecek</div>
           <img src="foto4.jpg" alt="Tayfun ve Açelya 4" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" />
         </div>
@@ -721,6 +722,23 @@
       lightbox.classList.remove("open");
       document.body.style.overflow = "";
     }
+
+    // Fotoğraf kutularına doğrudan tıklama ve klavye desteği.
+    document.querySelectorAll(".photo-item").forEach((item) => {
+      const image = item.querySelector("img");
+      const imageSrc = item.dataset.photo || (image ? image.getAttribute("src") : "");
+
+      item.addEventListener("click", () => {
+        if (imageSrc) openLightbox(imageSrc);
+      });
+
+      item.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          if (imageSrc) openLightbox(imageSrc);
+        }
+      });
+    });
 
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") closeLightbox();
