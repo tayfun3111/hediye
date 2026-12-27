@@ -394,8 +394,8 @@
     }
     .birth-sky::before, .birth-sky::after { content: none; }
     .sky-chart { position:absolute; inset:0; width:100%; height:100%; opacity:.98; }
-    .sky-chart .constellation { fill:none; stroke:rgba(170,195,225,.42); stroke-width:1.15; }
-    .sky-chart .star { fill:#f4f6ff; filter:drop-shadow(0 0 4px rgba(210,225,255,.8)); }
+    .sky-chart .sky-guide { fill:none; stroke:rgba(185,205,235,.12); stroke-width:1; }
+    .sky-chart .real-star { fill:#f4f0e6; filter:drop-shadow(0 0 2px rgba(225,235,255,.55)); }
     .sky-chart .bright { fill:#fff7df; filter:drop-shadow(0 0 7px rgba(255,235,190,.95)); }
     .sky-chart text { fill:rgba(215,226,245,.75); font:11px Georgia,serif; letter-spacing:.04em; }
     .sky-chart .milkyway { fill:none; stroke:rgba(180,196,230,.09); stroke-width:82; filter:blur(18px); }
@@ -769,9 +769,33 @@
     <!-- Açelya'nın doğduğu gece: tarih temalı yıldızlı gökyüzü -->
     <section class="section-card">
       <h2 class="section-title">Açelya'nın Yıldızları ✨</h2>
-      <p class="section-sub">Edirne · 30 Eylül 2004 · 21.00 — Gökyüzündeki her ışık, sana bir dilek olsun.</p>
+      <p class="section-sub">Edirne · 30 Eylül 2004 · 21.00</p>
       <div class="birth-sky" aria-label="Edirne, 30 Eylül 2004 saat 21.00 gökyüzü yıldız haritası">
-        <svg class="sky-chart" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="skyFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101d3b" stop-opacity=".05"/><stop offset="1" stop-color="#9baac8" stop-opacity=".09"/></linearGradient></defs><rect x="0" y="430" width="1000" height="70" fill="url(#skyFade)"/><path class="constellation" d="M 91.5 61.1 L 603.8 45.4 L 623.7 115.4"/><path class="constellation" d="M 416.2 75.9 L 603.8 45.4 L 623.7 115.4"/><path class="constellation" d="M 756.6 131.5 L 708.9 129.1 L 697.2 124.4 L 756.6 131.5"/><path class="constellation" d="M 552.3 178.1 L 544.1 184.3 L 537.0 193.9"/><path class="constellation" d="M 320.3 226.6 L 276.7 190.4 L 241.3 240.1 L 279.6 279.3 L 320.3 226.6"/><path class="constellation" d="M 241.3 240.1 L 197.4 275.5 L 161.1 300.8"/><path class="constellation" d="M 129.7 225.0 L 119.3 206.7 L 112.0 231.9 L 111.6 248.1 L 96.5 258.4"/><path class="constellation" d="M 569.7 389.5 L 559.8 346.6 L 504.0 282.8 L 506.7 273.2"/><circle class="bright" cx="91.5" cy="61.1" r="1.8"/><circle class="bright" cx="756.6" cy="131.5" r="1.3"/><circle class="bright" cx="544.1" cy="184.3" r="2.0"/><circle class="star" cx="603.8" cy="45.4" r="3.2"/><circle class="star" cx="623.7" cy="115.4" r="3.5"/><circle class="star" cx="416.2" cy="75.9" r="3.8"/><circle class="star" cx="708.9" cy="129.1" r="3.8"/><circle class="star" cx="697.2" cy="124.4" r="3.9"/><circle class="star" cx="552.3" cy="178.1" r="3.5"/><circle class="star" cx="537.0" cy="193.9" r="4.0"/><circle class="star" cx="320.3" cy="226.6" r="3.2"/><circle class="star" cx="276.7" cy="190.4" r="3.1"/><circle class="star" cx="279.6" cy="279.3" r="3.8"/><circle class="star" cx="241.3" cy="240.1" r="3.2"/><circle class="star" cx="197.4" cy="275.5" r="3.0"/><circle class="star" cx="161.1" cy="300.8" r="3.5"/><circle class="star" cx="129.7" cy="225.0" r="3.2"/><circle class="star" cx="119.3" cy="206.7" r="3.6"/><circle class="star" cx="112.0" cy="231.9" r="3.8"/><circle class="star" cx="111.6" cy="248.1" r="3.8"/><circle class="star" cx="96.5" cy="258.4" r="3.9"/><circle class="bright" cx="795.0" cy="383.6" r="2.1"/><circle class="star" cx="640.0" cy="417.4" r="2.6"/><circle class="star" cx="408.8" cy="382.3" r="2.5"/><circle class="star" cx="404.9" cy="195.0" r="3.5"/><circle class="star" cx="44.0" cy="138.6" r="3.5"/><circle class="star" cx="681.2" cy="244.3" r="3.7"/><circle class="star" cx="569.7" cy="389.5" r="3.8"/><circle class="star" cx="559.8" cy="346.6" r="3.8"/><circle class="star" cx="504.0" cy="282.8" r="3.8"/><circle class="star" cx="506.7" cy="273.2" r="3.9"/><text x="99.5" y="53.1">Deneb</text><text x="764.6" y="123.5">Vega</text><text x="552.1" y="176.3">Altair</text><text x="328.3" y="218.6">Markab</text><text x="284.7" y="182.4">Scheat</text><text x="249.3" y="232.1">Alpheratz</text><text x="205.4" y="267.5">Mirach</text><text x="137.7" y="217.0">Schedar</text><text x="803.0" y="375.6">Arcturus</text><text x="416.8" y="374.3">Fomalhaut</text><text x="648.0" y="409.4">Antares</text><text class="compass" x="0.0" y="480" text-anchor="middle">KUZEY</text><text class="compass" x="250.0" y="480" text-anchor="middle">DOĞU</text><text class="compass" x="500.0" y="480" text-anchor="middle">GÜNEY</text><text class="compass" x="750.0" y="480" text-anchor="middle">BATI</text></svg>
+        <svg class="sky-chart" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+ <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#02050d"/><stop offset=".55" stop-color="#071326"/><stop offset=".88" stop-color="#14233a"/><stop offset="1" stop-color="#263246"/>
+ </linearGradient>
+ <radialGradient id="moonGlow"><stop offset="0" stop-color="#fff1c7" stop-opacity=".7"/><stop offset="1" stop-color="#fff1c7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="horizonGlow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8d9ab0" stop-opacity=".12"/><stop offset="1" stop-color="#070b13" stop-opacity="0"/></linearGradient>
+ <filter id="moonGlow" x="-200%" y="-200%" width="400%" height="400%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1000" height="500" fill="url(#nightSky)"/>
+<path d="M0 355 Q160 330 310 360 T650 350 T1000 355 L1000 500 L0 500Z" fill="url(#horizonGlow)"/>
+<path class="sky-guide" d="M103.9,62.0 L543.1,187.2"/><path class="sky-guide" d="M103.9,62.0 L752.9,131.7"/><path class="sky-guide" d="M752.9,131.7 L543.1,187.2"/><path class="sky-guide" d="M130.5,225.5 L241.9,241.7"/><path class="sky-guide" d="M241.9,241.7 L321.1,228.6"/><path class="sky-guide" d="M321.1,228.6 L278.0,192.2"/>
+<circle class="real-star" cx="241.9" cy="241.7" r="1.19" opacity="0.93"/><circle class="real-star" cx="130.5" cy="225.5" r="1.10" opacity="0.91"/><circle class="real-star" cx="334.2" cy="405.3" r="1.21" opacity="0.94"/><circle class="real-star" cx="207.6" cy="349.8" r="1.22" opacity="0.94"/><circle class="real-star" cx="2.6" cy="250.5" r="1.23" opacity="0.94"/><circle class="real-star" cx="118.0" cy="332.2" r="1.32" opacity="0.97"/><circle class="real-star" cx="85.8" cy="399.0" r="2.14" opacity="1.00"/><circle class="real-star" cx="948.5" cy="351.4" r="1.32" opacity="0.97"/><circle class="real-star" cx="905.3" cy="331.4" r="1.33" opacity="0.97"/><circle class="real-star" cx="874.3" cy="321.9" r="1.29" opacity="0.96"/><circle class="real-star" cx="794.6" cy="383.2" r="2.20" opacity="1.00"/><circle class="real-star" cx="941.0" cy="251.3" r="1.18" opacity="0.93"/><circle class="real-star" cx="779.3" cy="301.4" r="1.11" opacity="0.91"/><circle class="real-star" cx="639.4" cy="418.0" r="1.67" opacity="1.00"/><circle class="real-star" cx="636.6" cy="356.3" r="1.01" opacity="0.89"/><circle class="real-star" cx="591.4" cy="421.3" r="1.40" opacity="0.98"/><circle class="real-star" cx="679.1" cy="244.9" r="1.18" opacity="0.93"/><circle class="real-star" cx="844.6" cy="158.6" r="1.10" opacity="0.91"/><circle class="real-star" cx="569.2" cy="391.1" r="1.32" opacity="0.97"/><circle class="real-star" cx="752.9" cy="131.7" r="2.17" opacity="1.00"/><circle class="real-star" cx="559.1" cy="348.5" r="1.21" opacity="0.94"/><circle class="real-star" cx="543.1" cy="187.2" r="1.81" opacity="1.00"/><circle class="real-star" cx="103.9" cy="62.0" r="1.58" opacity="1.00"/><circle class="real-star" cx="404.9" cy="198.1" r="1.03" opacity="0.89"/><circle class="real-star" cx="408.2" cy="384.6" r="1.62" opacity="1.00"/><circle class="real-star" cx="278.0" cy="192.2" r="1.02" opacity="0.89"/><circle class="real-star" cx="321.1" cy="228.6" r="1.00" opacity="0.88"/>
+
+<g class="moon-group" transform="translate(229.7 379.0)">
+  <circle r="23" fill="#fff0bd" opacity=".10" filter="url(#moonGlow)"/>
+  <circle r="8.4" fill="#fff4d7"/>
+  <path d="M 2.0 -8.15 A 8.4 8.4 0 0 1 2.0 8.15 A 7.3 8.4 0 0 0 2.0 -8.15" fill="#29354d" opacity=".22"/>
+</g>
+<path d="M0 432 Q70 425 125 431 T260 429 T400 433 T540 428 T690 432 T850 429 T1000 433 L1000 500 L0 500Z" fill="#050912" opacity=".88"/>
+<path d="M0 448 L0 434 L65 434 L65 448 L82 448 L82 438 L104 438 L104 448 L190 448 L190 436 L207 436 L207 448 L300 448 L300 440 L326 440 L326 448 L420 448 L420 435 L444 435 L444 448 L535 448 L535 439 L560 439 L560 448 L660 448 L660 435 L683 435 L683 448 L770 448 L770 440 L790 440 L790 448 L890 448 L890 436 L916 436 L916 448 L1000 448 L1000 500 L0 500Z" fill="#03070d" opacity=".95"/>
+<g class="horizon-labels" fill="#aab8cc" opacity=".65" font-family="Georgia,serif" font-size="12" letter-spacing="2">
+ <text x="18" y="474">KUZEY</text><text x="250" y="474">DOĞU</text><text x="500" y="474">GÜNEY</text><text x="750" y="474">BATI</text>
+</g>
+</svg>
         <div class="sky-caption">
           <span class="sky-date">30 · 09 · 2004</span>
           <strong>Açelya</strong>
@@ -1014,9 +1038,6 @@
       noBtn.style.top = randY + "px";
     }
 
-    noBtn.addEventListener("mouseenter", () => {
-      if (noClickCount < 3) moveNoButton();
-    });
     noBtn.addEventListener("click", (e) => {
       e.preventDefault();
       noClickCount += 1;
