@@ -386,38 +386,19 @@
       border-radius: 18px;
       isolation: isolate;
       background:
-        radial-gradient(ellipse at 50% 115%, rgba(224,109,131,.28), transparent 48%),
-        radial-gradient(ellipse at 18% 20%, rgba(105,91,180,.26), transparent 42%),
-        radial-gradient(ellipse at 80% 35%, rgba(216,178,124,.16), transparent 38%),
-        linear-gradient(145deg, #080b20, #17132d 55%, #090d20);
+        radial-gradient(ellipse at 50% 110%, rgba(55,75,125,.22), transparent 55%),
+        radial-gradient(ellipse at 78% 18%, rgba(39,57,105,.18), transparent 42%),
+        linear-gradient(155deg, #030713, #071329 52%, #020611);
       border: 1px solid rgba(216,178,124,.35);
       box-shadow: inset 0 0 55px rgba(0,0,0,.45), 0 15px 40px rgba(0,0,0,.25);
     }
-    .birth-sky::before, .birth-sky::after {
-      content: "";
-      position: absolute;
-      inset: -30%;
-      pointer-events: none;
-      background-image:
-        radial-gradient(2px 2px at 12% 22%, #fff 98%, transparent),
-        radial-gradient(1px 1px at 24% 68%, #ffe8bd 98%, transparent),
-        radial-gradient(2px 2px at 38% 14%, #fff 98%, transparent),
-        radial-gradient(1px 1px at 53% 38%, #fff 98%, transparent),
-        radial-gradient(2px 2px at 67% 19%, #ffe8bd 98%, transparent),
-        radial-gradient(1px 1px at 78% 72%, #fff 98%, transparent),
-        radial-gradient(2px 2px at 91% 43%, #fff 98%, transparent),
-        radial-gradient(1px 1px at 8% 84%, #ffe8bd 98%, transparent),
-        radial-gradient(1px 1px at 45% 83%, #fff 98%, transparent),
-        radial-gradient(2px 2px at 84% 10%, #fff 98%, transparent);
-      background-size: 310px 230px;
-      animation: starDrift 34s linear infinite, starTwinkle 3.5s ease-in-out infinite alternate;
-    }
-    .birth-sky::after {
-      opacity: .55;
-      transform: scale(1.25);
-      animation-duration: 48s, 5s;
-      animation-direction: reverse, alternate;
-    }
+    .birth-sky::before, .birth-sky::after { content: none; }
+    .sky-chart { position:absolute; inset:0; width:100%; height:100%; opacity:.98; }
+    .sky-chart .constellation { fill:none; stroke:rgba(170,195,225,.42); stroke-width:1.15; }
+    .sky-chart .star { fill:#f4f6ff; filter:drop-shadow(0 0 4px rgba(210,225,255,.8)); }
+    .sky-chart .bright { fill:#fff7df; filter:drop-shadow(0 0 7px rgba(255,235,190,.95)); }
+    .sky-chart text { fill:rgba(215,226,245,.75); font:11px Georgia,serif; letter-spacing:.04em; }
+    .sky-chart .milkyway { fill:none; stroke:rgba(180,196,230,.09); stroke-width:82; filter:blur(18px); }
     .sky-glow {
       position: absolute;
       width: 70%;
@@ -788,17 +769,16 @@
     <!-- Açelya'nın doğduğu gece: tarih temalı yıldızlı gökyüzü -->
     <section class="section-card">
       <h2 class="section-title">Açelya'nın Yıldızları ✨</h2>
-      <p class="section-sub">30 Eylül 2004 — Gökyüzündeki her ışık, sana bir dilek olsun.</p>
-      <div class="birth-sky" aria-label="Parlayan yıldızlarla romantik gece gökyüzü">
-        <div class="sky-glow"></div>
-        <div class="sky-stars"></div>
+      <p class="section-sub">Edirne · 30 Eylül 2004 · 21.00 — Gökyüzündeki her ışık, sana bir dilek olsun.</p>
+      <div class="birth-sky" aria-label="Edirne, 30 Eylül 2004 saat 21.00 gökyüzü yıldız haritası">
+        <svg class="sky-chart" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="skyFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101d3b" stop-opacity=".05"/><stop offset="1" stop-color="#9baac8" stop-opacity=".09"/></linearGradient></defs><rect x="0" y="430" width="1000" height="70" fill="url(#skyFade)"/><path class="constellation" d="M 91.5 61.1 L 603.8 45.4 L 623.7 115.4"/><path class="constellation" d="M 416.2 75.9 L 603.8 45.4 L 623.7 115.4"/><path class="constellation" d="M 756.6 131.5 L 708.9 129.1 L 697.2 124.4 L 756.6 131.5"/><path class="constellation" d="M 552.3 178.1 L 544.1 184.3 L 537.0 193.9"/><path class="constellation" d="M 320.3 226.6 L 276.7 190.4 L 241.3 240.1 L 279.6 279.3 L 320.3 226.6"/><path class="constellation" d="M 241.3 240.1 L 197.4 275.5 L 161.1 300.8"/><path class="constellation" d="M 129.7 225.0 L 119.3 206.7 L 112.0 231.9 L 111.6 248.1 L 96.5 258.4"/><path class="constellation" d="M 569.7 389.5 L 559.8 346.6 L 504.0 282.8 L 506.7 273.2"/><circle class="bright" cx="91.5" cy="61.1" r="1.8"/><circle class="bright" cx="756.6" cy="131.5" r="1.3"/><circle class="bright" cx="544.1" cy="184.3" r="2.0"/><circle class="star" cx="603.8" cy="45.4" r="3.2"/><circle class="star" cx="623.7" cy="115.4" r="3.5"/><circle class="star" cx="416.2" cy="75.9" r="3.8"/><circle class="star" cx="708.9" cy="129.1" r="3.8"/><circle class="star" cx="697.2" cy="124.4" r="3.9"/><circle class="star" cx="552.3" cy="178.1" r="3.5"/><circle class="star" cx="537.0" cy="193.9" r="4.0"/><circle class="star" cx="320.3" cy="226.6" r="3.2"/><circle class="star" cx="276.7" cy="190.4" r="3.1"/><circle class="star" cx="279.6" cy="279.3" r="3.8"/><circle class="star" cx="241.3" cy="240.1" r="3.2"/><circle class="star" cx="197.4" cy="275.5" r="3.0"/><circle class="star" cx="161.1" cy="300.8" r="3.5"/><circle class="star" cx="129.7" cy="225.0" r="3.2"/><circle class="star" cx="119.3" cy="206.7" r="3.6"/><circle class="star" cx="112.0" cy="231.9" r="3.8"/><circle class="star" cx="111.6" cy="248.1" r="3.8"/><circle class="star" cx="96.5" cy="258.4" r="3.9"/><circle class="bright" cx="795.0" cy="383.6" r="2.1"/><circle class="star" cx="640.0" cy="417.4" r="2.6"/><circle class="star" cx="408.8" cy="382.3" r="2.5"/><circle class="star" cx="404.9" cy="195.0" r="3.5"/><circle class="star" cx="44.0" cy="138.6" r="3.5"/><circle class="star" cx="681.2" cy="244.3" r="3.7"/><circle class="star" cx="569.7" cy="389.5" r="3.8"/><circle class="star" cx="559.8" cy="346.6" r="3.8"/><circle class="star" cx="504.0" cy="282.8" r="3.8"/><circle class="star" cx="506.7" cy="273.2" r="3.9"/><text x="99.5" y="53.1">Deneb</text><text x="764.6" y="123.5">Vega</text><text x="552.1" y="176.3">Altair</text><text x="328.3" y="218.6">Markab</text><text x="284.7" y="182.4">Scheat</text><text x="249.3" y="232.1">Alpheratz</text><text x="205.4" y="267.5">Mirach</text><text x="137.7" y="217.0">Schedar</text><text x="803.0" y="375.6">Arcturus</text><text x="416.8" y="374.3">Fomalhaut</text><text x="648.0" y="409.4">Antares</text><text class="compass" x="0.0" y="480" text-anchor="middle">KUZEY</text><text class="compass" x="250.0" y="480" text-anchor="middle">DOĞU</text><text class="compass" x="500.0" y="480" text-anchor="middle">GÜNEY</text><text class="compass" x="750.0" y="480" text-anchor="middle">BATI</text></svg>
         <div class="sky-caption">
           <span class="sky-date">30 · 09 · 2004</span>
           <strong>Açelya</strong>
           <span>Sen doğduğun gece, gökyüzüne bir yıldız daha eklendi.</span>
         </div>
       </div>
-      <p class="sky-note">Edirne · 30 Eylül 2004 · Referans saat: 21.00. Doğum saati bilinmediği için bu bölüm romantik, temsili bir yıldız manzarasıdır; kesin astronomik doğum haritası değildir.</p>
+
     </section>
 
     <!-- 100 sebep kavanozu -->
